@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual env
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Data and checkpoints (do not commit)
+data/
+*.pkl
+*.pt
+*.pth
+*.npz
+logs/
+checkpoints/
+outputs/
+
+# Generated demos
+demo_data*.npz
+*.mp4
+*.gif
+preview_*.png
+demo_frame_*.png
+
+# Visualizations
+*.pdf
+tsne_*.png
+attention_*.png
+proto_*.png
+
+# OS
+Thumbs.db
+ehthumbs.db
